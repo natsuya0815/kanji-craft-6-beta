@@ -1,0 +1,81 @@
+{
+  "stage4New": 46,
+  "review": 20,
+  "distinctReview": 20,
+  "readingRank": [
+    [
+      "穴",
+      "あな"
+    ],
+    [
+      "敬",
+      "けい"
+    ],
+    [
+      "異",
+      "い"
+    ],
+    [
+      "胃",
+      "い"
+    ]
+  ],
+  "modes": [
+    {
+      "bank": 8,
+      "regular": 66,
+      "boss": 8,
+      "award": 100
+    },
+    {
+      "bank": 10,
+      "regular": 66,
+      "boss": 8,
+      "award": 100
+    },
+    {
+      "bank": 12,
+      "regular": 66,
+      "boss": 8,
+      "award": 100
+    }
+  ],
+  "drawings": 90,
+  "bossRetry": [
+    {
+      "hp": 2,
+      "steps": "掃除",
+      "solved": 33,
+      "amount": 50
+    },
+    {
+      "hp": 1,
+      "steps": "縮尺",
+      "solved": 33,
+      "amount": 50
+    },
+    {
+      "hp": 3,
+      "steps": "垂直",
+      "solved": 33,
+      "amount": 50
+    },
+    {
+      "hp": 2,
+      "steps": "注射",
+      "solved": 33,
+      "amount": 50
+    }
+  ],
+  "challenge": [
+    3,
+    [
+      true,
+      true,
+      true
+    ],
+    30
+  ],
+  "backup": "v14 + Stage4 export/import and reload, old ledger preserved"
+}
+PASS: Stage 4 exact 針→釘, unknown, timeout/partial remain 42s; one HP/record, one manual advance, correct advance unchanged.

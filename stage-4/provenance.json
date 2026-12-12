@@ -1,0 +1,237 @@
+{
+  "射": {
+    "source": "AnimCJK",
+    "modified": false,
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "gitBlob": "7d3a7081ee24c4302b7f13c7ac1456902d065f75"
+  },
+  "捨": {
+    "source": "AnimCJK",
+    "modified": false,
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "gitBlob": "a61e30990fea9ed51d305a5db34fb45f905d5d2c"
+  },
+  "尺": {
+    "source": "AnimCJK",
+    "modified": false,
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "gitBlob": "3c562a60612a71217ef49adbb1fbb3d53306f1cd"
+  },
+  "若": {
+    "source": "AnimCJK",
+    "modified": false,
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "gitBlob": "117168a2875308201f473c5fb46e9af3c00979c8"
+  },
+  "樹": {
+    "source": "AnimCJK",
+    "modified": false,
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "gitBlob": "f93a2ed10e10c190e2de844ef989187911f6e81b"
+  },
+  "収": {
+    "source": "AnimCJK",
+    "modified": false,
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "gitBlob": "d9c6758b14f216e29bd1f22cdac89eb9a5ea2282"
+  },
+  "宗": {
+    "source": "AnimCJK",
+    "modified": false,
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "gitBlob": "fc4966f0b316c683c44dbb507bd0d40715d060c1"
+  },
+  "就": {
+    "source": "AnimCJK",
+    "modified": false,
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "gitBlob": "08eb7831a592f5aac3d52e7ad3bec78956179cea"
+  },
+  "衆": {
+    "source": "AnimCJK",
+    "modified": false,
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "gitBlob": "1cb8b7ccf5d7f6f2a29723b58eafb279dc226a4b"
+  },
+  "従": {
+    "source": "AnimCJK",
+    "modified": false,
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "gitBlob": "75e211f658152b1733eebda7f202a3b72b4a6d6e"
+  },
+  "縦": {
+    "source": "subAnimJ",
+    "modified": true,
+    "commit": "70c5b822e571a7eabc8f50c271b788eb07d41526",
+    "gitBlob": "4d870355e6e933c1fc68a11e26dd208d98b308e6",
+    "strokes": 16,
+    "changedStrokes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "optical": null
+  },
+  "縮": {
+    "source": "subAnimJ",
+    "modified": true,
+    "commit": "70c5b822e571a7eabc8f50c271b788eb07d41526",
+    "gitBlob": "dc810ed4722eec128b43183f28478ae1af101205",
+    "strokes": 17,
+    "changedStrokes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      16
+    ],
+    "optical": null
+  },
+  "熟": {
+    "source": "AnimCJK",
+    "modified": false,
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "gitBlob": "97f03fabdb0963267339411c6fd1625ba7134efa"
+  },
+  "純": {
+    "source": "subAnimJ",
+    "modified": true,
+    "commit": "70c5b822e571a7eabc8f50c271b788eb07d41526",
+    "gitBlob": "81f6cf7851c0976d15c117415a5936aa4799e3cd",
+    "strokes": 10,
+    "changedStrokes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "optical": null
+  },
+  "処": {
+    "source": "AnimCJK",
+    "modified": false,
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "gitBlob": "8d6763811dee9ee9aab90a1ac1afa7fba176e533"
+  },
+  "除": {
+    "source": "AnimCJK",
+    "modified": false,
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "gitBlob": "8d2170f215deeac90b79cdc3f0921655af5042f7"
+  },
+  "承": {
+    "source": "AnimCJK",
+    "modified": false,
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "gitBlob": "e6d15b343d214dd6c738b4abe351e76c8b7b821d"
+  },
+  "将": {
+    "source": "AnimCJK",
+    "modified": false,
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "gitBlob": "dbad275af95b38d613d79d275fb4e219295e3227"
+  },
+  "傷": {
+    "source": "AnimCJK",
+    "modified": false,
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "gitBlob": "5f0d055a0abcd65b9961e1b0733bf2194abdfa2b"
+  },
+  "障": {
+    "source": "AnimCJK",
+    "modified": false,
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "gitBlob": "d92a2010f52d10d14af71b744fffda0b861c9b4f"
+  },
+  "蒸": {
+    "source": "AnimCJK",
+    "modified": false,
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "gitBlob": "6685e06bad55ded819595575dbb782bf933727be"
+  },
+  "針": {
+    "source": "AnimCJK",
+    "modified": false,
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "gitBlob": "57f8e8d86dcf897175c2db6a91e1b4c46e1d9e62"
+  },
+  "仁": {
+    "source": "AnimCJK",
+    "modified": false,
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "gitBlob": "db2b492e5cb19bfffb1da632b2aaf8c769c6c542"
+  },
+  "垂": {
+    "source": "AnimCJK",
+    "modified": false,
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "gitBlob": "f578e8817c08ddd183a6d534b234dd413caf51be"
+  },
+  "推": {
+    "source": "AnimCJK",
+    "modified": false,
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "gitBlob": "2ae0b19cb9703a4180336439af4b0e21fbdbb8f8"
+  },
+  "寸": {
+    "source": "AnimCJK",
+    "modified": false,
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "gitBlob": "4bc814e62c5678d78a9ad14a633b1242110ffd81"
+  },
+  "盛": {
+    "source": "AnimCJK",
+    "modified": false,
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "gitBlob": "b12616cf7e0b22d5f6377f3a687d385d2f40f011"
+  },
+  "聖": {
+    "source": "AnimCJK",
+    "modified": false,
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "gitBlob": "345ff2dfb671cc4745917865be442fb2147266e6"
+  },
+  "誠": {
+    "source": "AnimCJK",
+    "modified": false,
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "gitBlob": "43113f9ab4efa387053f0087a38cbd2323464d06"
+  },
+  "舌": {
+    "source": "AnimCJK",
+    "modified": false,
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "gitBlob": "bf460d45eeb2497b0d00590a5911ec0dc2d9c11c"
+  },
+  "注": {
+    "source": "AnimCJK",
+    "modified": false,
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "gitBlob": "7e824079f983edf45087e984a38168824c5318b6"
+  },
+  "掃": {
+    "source": "AnimCJK",
+    "modified": false,
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "gitBlob": "fb297072d0d00e216c97bf03a69ef50715dde7c3"
+  },
+  "直": {
+    "source": "subAnimJ",
+    "modified": true,
+    "commit": "70c5b822e571a7eabc8f50c271b788eb07d41526",
+    "gitBlob": "2ad834c76f47915e4443a89404fb85c2ad737625",
+    "strokes": 8,
+    "changedStrokes": [
+      5,
+      6
+    ],
+    "optical": null
+  }
+}
