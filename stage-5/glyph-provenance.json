@@ -1,0 +1,872 @@
+{
+  "宣": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/23459.svg",
+    "sha256": "eff2b566f7a853faa1a427e2eb9e47267975d5eb2c0a4f5dbf0e49debee2c99a"
+  },
+  "専": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/23554.svg",
+    "sha256": "50965fe6361d23f9ab17ada12146d58164cc1afbdbe23a6618b79c6ddc26a585"
+  },
+  "泉": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/27849.svg",
+    "sha256": "6eb700d488a81c8f5667f1fbc91ad9b14301de00f443bd5bb32eed727c699870"
+  },
+  "銭": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/37549.svg",
+    "sha256": "5e1113605015a93fd06b34c5e9cbff2fcf682b86e3c953f0763ce3468395c346"
+  },
+  "善": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/21892.svg",
+    "sha256": "14bb51e2cb19912c8562fd500e76b81360e55511365979dae1739e39b22897b6"
+  },
+  "奏": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/22863.svg",
+    "sha256": "8bc5f1b9dc0ec7ba9211af1a4e62f3b9b3375d345a3a58d275a6d10340e5afef"
+  },
+  "窓": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/31379.svg",
+    "sha256": "a543f38602d5b8f909ec99921e24959e35c758ce24331651796640191976eab7"
+  },
+  "層": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/23652.svg",
+    "sha256": "d1a7a4adf3f62b9398e827c310fd486ea0c68bba0eccd4907a528d1d6d1aeaf5"
+  },
+  "操": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/25805.svg",
+    "sha256": "f8251f4712cd390be4afd309b35dd8db80cb4f0c4eef3e6982329333aa62cac9"
+  },
+  "蔵": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/34101.svg",
+    "sha256": "75a963baa059e33cc7b4802f26b6b4dad63ff301cc27f6b58cfe984c3cdd691c"
+  },
+  "臓": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/33235.svg",
+    "sha256": "de62d97af4e3533ea4c1a26cee4800a9808e7c9733698b31944a6867715d63d5"
+  },
+  "存": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/23384.svg",
+    "sha256": "875ca1e115f0fe53fc2347d729d22ee6a075ed6ed5ca16aade3d0b38f42bace0"
+  },
+  "尊": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/23562.svg",
+    "sha256": "e88b4178d8e79765e13713a23b5b0881c976759eff16a027887e1692181dbc6e"
+  },
+  "退": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/36864.svg",
+    "sha256": "8b394cbd415875c1e0bf5ad29798f88155b71c17d582ead7171a932a525307ce"
+  },
+  "宅": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/23429.svg",
+    "sha256": "1abf6441d5219a68248945e09d3c2cae07bb89d8c3678a7d3502685de35085f7"
+  },
+  "担": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/25285.svg",
+    "sha256": "1731a4b227bbc82fdb172497fde8735090cea3bdd1dff009402768b14a119a2f"
+  },
+  "探": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/25506.svg",
+    "sha256": "9aeda3fe5fa699bf9008c2ef1eff6847a319cd5362e6e4ac306a6354236d7d0a"
+  },
+  "段": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/27573.svg",
+    "sha256": "ac656101714ffc6cd38abdee9c73ce1bda1c8b23879b55beae3b83c24b4038cc"
+  },
+  "値": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/20516.svg",
+    "sha256": "070102b1b9dab13ccee99694c0e6b00db8724e999d4cba10ebd29e82b9af32ab"
+  },
+  "宙": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/23449.svg",
+    "sha256": "7a8ca7e90a1ce838aa99a04b0e9a7a045a53efa630de1b6892812119c8bcc635"
+  },
+  "庁": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/24193.svg",
+    "sha256": "772185ad795d31600663255e77a1e35b5f7e52d4938032c195c1e63deb039466"
+  },
+  "頂": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/38914.svg",
+    "sha256": "f48043b38590722e7bbfd17caf5421db9c56eb206f94dbf3f9b6c6db03d68b5e"
+  },
+  "腸": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/33144.svg",
+    "sha256": "68af04b8b0ff9b6f79f65460ee4a82983e19a87db82964e98d9230a4987d2810"
+  },
+  "潮": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/28526.svg",
+    "sha256": "533c3167a7d35557b4dd19d1d489de605dafb2bf4109e116f4e256efe35597ea"
+  },
+  "賃": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/36035.svg",
+    "sha256": "c4366c9abf63182bd5c58527575906ff060afcf349ed1d0058c3c80113151aa7"
+  },
+  "痛": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/30171.svg",
+    "sha256": "e27095bf9fee6d40740446d17166bec8ce90ba713760f348bb6ce65187514457"
+  },
+  "敵": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/25973.svg",
+    "sha256": "28b3b9feb9fc6bb2bce2b081ce5b88adfb13c6488734cfea601116d7675aa338"
+  },
+  "展": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/23637.svg",
+    "sha256": "7e752081661687f5768bdc03fed76ad9fb00e8f76980434f958dfc33d38230d2"
+  },
+  "討": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/35342.svg",
+    "sha256": "28de978e6196c5cb5bdaa4f2c327b7b5dbaad60d4ccd9a9613b3cfe988825dca"
+  },
+  "党": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/20826.svg",
+    "sha256": "963b77962ec5d60f868a8ff143007e0c43145f58cf67099c52ca2420d3223761"
+  },
+  "言": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/35328.svg",
+    "sha256": "8e4f622ff55a03724cdc4082a8523f47b71f55b431247ee8f30a14a6f5c70c10"
+  },
+  "階": {
+    "source": "subAnimJ",
+    "commit": "70c5b822e571a7eabc8f50c271b788eb07d41526",
+    "url": "https://github.com/k1LoW/subAnimJ/blob/70c5b822e571a7eabc8f50c271b788eb07d41526/svgsJa/38542.svg",
+    "sha256": "60a881cde00dcd573a3fd72e30724c6fcb002a8569a5d48e68d9f6d4b00fe1fc"
+  },
+  "心": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/24515.svg",
+    "sha256": "722b5f0185e3732fc49d47857a4dac87aee1dc2b55a15dbc5b054a1627f8c459"
+  },
+  "守": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/23432.svg",
+    "sha256": "212ecdfb46f330df80dbcffea3ecf4836c38288f21e7264835dcf8eeb1ac2e65"
+  },
+  "宗": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/23447.svg",
+    "sha256": "712d1b37c5058deb472ced0bb19da8b703434d09befc4aa1f9923cb1e0c78cc4"
+  },
+  "冖": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/20886.svg",
+    "sha256": "92a1d81a4c80cf258709b496c6d28446e45743e41db78e59c18775395f660001"
+  },
+  "爫": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/29227.svg",
+    "sha256": "6fe63a5a3b4d8eb8f7635d9ff8d16c4f95be202c7afd2de857bc9a46dbb5b9b6"
+  },
+  "⺌": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/11916.svg",
+    "sha256": "5118e9ca6109ee9359dc72cb18fdec3dfe43cd235ff4dafdad4ec597f92ee210"
+  },
+  "罒": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/32594.svg",
+    "sha256": "f9c331d8ac77d25c965c6becac01d02fd9fd20c7dd622e7f909e2772ce367081"
+  },
+  "止": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/27490.svg",
+    "sha256": "d9bdcc7fe660f95158768586d542af5295ea20176224e72ce0e92ddaa82bfa52"
+  },
+  "土": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/22303.svg",
+    "sha256": "b4288ba0b9998651ba94e4114ec06ccba67008043176badd7f08f25bfea108f0"
+  },
+  "立": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/31435.svg",
+    "sha256": "48f322ba2a17b821c9856c9cda56796513a834096898f022dfed149cc57bce16"
+  },
+  "広": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/24195.svg",
+    "sha256": "25f1c8e05cca0893caf258e08babcd779e8b2959835de207226832880e8a6cf5"
+  },
+  "丘": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/19992.svg",
+    "sha256": "1a9c3cc038728a2207076e76640ecf2875805387fc9dbec1bcaabc4e0d3007a2"
+  },
+  "元": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/20803.svg",
+    "sha256": "8cf00cda03b32cc870ac581fa7d6bc0765f62f61ca138fbe9809778393663911"
+  },
+  "針": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/37341.svg",
+    "sha256": "edb15af66a8086c65ae0e5531a01a4fed202cfd43d0f98ab13ab9391048dad4e"
+  },
+  "方": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/26041.svg",
+    "sha256": "6719ff379732df96bb14f60afd58de356eed17e27e1b7af7836da7bb21c7b061"
+  },
+  "牛": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/29275.svg",
+    "sha256": "23fc46575cb96d9a2e59a733f1d755b1ddec113eec6377f5ddff196072ba560b"
+  },
+  "斤": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/26020.svg",
+    "sha256": "5790aa5417a32834a13c5150e96c8e35bc5d3020634d0ea394acb5bffb6755e5"
+  },
+  "又": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/21448.svg",
+    "sha256": "7b82252eb62154554f96b9a8f0be72fe3eb404373675b8ba8092a041ace1aabf"
+  },
+  "竹": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/31481.svg",
+    "sha256": "0971ede1a81646b7f760f4c1d250aaddae6e961fe53f33c7bb78a2519fcb9606"
+  },
+  "田": {
+    "source": "subAnimJ",
+    "commit": "70c5b822e571a7eabc8f50c271b788eb07d41526",
+    "url": "https://github.com/k1LoW/subAnimJ/blob/70c5b822e571a7eabc8f50c271b788eb07d41526/svgsJa/30000.svg",
+    "sha256": "630865b4664181c2496d2a37bcdd2b42b155c116456de1e3db206b1692bfeff5"
+  },
+  "増": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/22679.svg",
+    "sha256": "91efe58935a2922b9299f63de9ef76d71d277337ac175ea3c0920fa9cd62e972"
+  },
+  "厂": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/21378.svg",
+    "sha256": "a957d613b08d85037cc2a0f3ee3baa770fa50b69f8671c2e543b9ad4114ca83d"
+  },
+  "門": {
+    "source": "subAnimJ",
+    "commit": "70c5b822e571a7eabc8f50c271b788eb07d41526",
+    "url": "https://github.com/k1LoW/subAnimJ/blob/70c5b822e571a7eabc8f50c271b788eb07d41526/svgsJa/38272.svg",
+    "sha256": "7a72fcd2577b9c2e393ef46f515a7becca1d32095a2f3b9ece0f6eafd54803ef"
+  },
+  "冂": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/20866.svg",
+    "sha256": "f5f6cc99c630d3e31972e7e826a408ceed24655ac9a20c679ab4ef3ac02bd733"
+  },
+  "匚": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/21274.svg",
+    "sha256": "36868160f36c04a0a9792239fd2a5ac8014f04ad46f573dbfa7fec0e8a993880"
+  },
+  "甲": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/30002.svg",
+    "sha256": "b7008d17e7bfc2ca2529b6ba34ccc277b30c0842d38ba79ee67a8bec360e7d3f"
+  },
+  "凵": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/20981.svg",
+    "sha256": "418ca1ba6417781febd489f4cc6544d74eadb8d572eaca1e3f11b00b9f98992d"
+  },
+  "麻": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/40635.svg",
+    "sha256": "fdd4f59c6e32ea6aa01dca48eb79342246c70e679c12c1bfa6cf0dd0a8f4a885"
+  },
+  "戶": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/25142.svg",
+    "sha256": "ded4c592b2f3913cafcbf3829e8dfb5fecb2c7885327a44a14e5ec00145b261f"
+  },
+  "勹": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/21241.svg",
+    "sha256": "8d0c0a2bf96f60998120b31b68495e3c8392f420547beb3d0d1fbb7205bebc5f"
+  },
+  "气": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/27668.svg",
+    "sha256": "b219bc96c2d5791c567c1fb443ff1b3ddf5ea195ac162d4f28a8a457f48f2489"
+  },
+  "雨": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/38632.svg",
+    "sha256": "67924bb1d69da60aacccf9d0928ecefdbb78c6f58215fdc21b084a54fbdaf4b9"
+  },
+  "風": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/39080.svg",
+    "sha256": "15efca4833a044ae77ea5d817f601d26b3c06ac57b2b5edc2736bc60200da025"
+  },
+  "内": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/20869.svg",
+    "sha256": "15e16389290614a694d179e78a7e16f93ed7481f1296a2d2d6fa64cc318f8b0e"
+  },
+  "山": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/23665.svg",
+    "sha256": "54054fd4f962a7b12afe75f700bb18b524ca71797e98304232f43b2805940ffb"
+  },
+  "夫": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/22827.svg",
+    "sha256": "5a9b895e6704f7d03708222c079e06a7d849502ad575d595cc1c2e5c81b85211"
+  },
+  "可": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/21487.svg",
+    "sha256": "ea1f208797d9c8204844bd9a9dcc88ab1c72fd349bfb98996b5a10f7995268a5"
+  },
+  "用": {
+    "source": "subAnimJ",
+    "commit": "70c5b822e571a7eabc8f50c271b788eb07d41526",
+    "url": "https://github.com/k1LoW/subAnimJ/blob/70c5b822e571a7eabc8f50c271b788eb07d41526/svgsJa/29992.svg",
+    "sha256": "9befc316b4bb1261fad199666217e39e86d00ede0c55d4d005b69e114a3cd275"
+  },
+  "王": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/29579.svg",
+    "sha256": "9daeebf59f61a989ac612a207303fb1f285853925d63448154464318653340b4"
+  },
+  "中": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/20013.svg",
+    "sha256": "938425062e439cf0adaa5d5e665bf40d53b6e5a1e11fdf504d2d3380f28d693d"
+  },
+  "米": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/31859.svg",
+    "sha256": "523699c30ff400390119930be04b60a94962cee74055dac98aea087289344789"
+  },
+  "平": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/24179.svg",
+    "sha256": "b657bee749d55371bc841aa9ffa1b569bc354614bc55246e949d290b1cbf49a8"
+  },
+  "吉": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/21513.svg",
+    "sha256": "75e04fc1905e069c4717511a1300baa1ec421753613832dba48b78934aec34dc"
+  },
+  "良": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/33391.svg",
+    "sha256": "669056a9f8403597a94af5ce3c9b00e42c4ca07ee8d16ae975f0fb7f4bd75aa4"
+  },
+  "古": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/21476.svg",
+    "sha256": "964b726359e6188ed1e18cea9ba8cfc3e3f39d88e8d5aa33c0aea93dd59e5718"
+  },
+  "吾": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/21566.svg",
+    "sha256": "0a12238a2c0624c2489fe497eccd359dffc36f152e90dc58de9383d22e20eabf"
+  },
+  "甘": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/29976.svg",
+    "sha256": "8bd4bdf022a79694f15229b4018c916683e21f6c39238ad74954125f604e9ea0"
+  },
+  "寺": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/23546.svg",
+    "sha256": "f8d72edfea8ebbf0dd40ae5e8cd02355a449081b443b964c56486435beb59c45"
+  },
+  "市": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/24066.svg",
+    "sha256": "a592673496bd7ca85d00282a429a3e71b9a0b1551a052cd3aa89ae42ff1227df"
+  },
+  "朱": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/26417.svg",
+    "sha256": "47778322b78717f83fa79dc85415cd7a0220131aa1f296ce76ac50da6b79f54e"
+  },
+  "主": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/20027.svg",
+    "sha256": "3f11591298a35399ae6125cb866945e8c8ab014cfee8c32d612681b4019556f5"
+  },
+  "尺": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/23610.svg",
+    "sha256": "cf4289c124beff976a6c852067b1c9b0382a63354cf30e1c0a20354f37657dfa"
+  },
+  "石": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/30707.svg",
+    "sha256": "4c0fa4c3d075eb75bc17410ff3c7ae9308e9bf9bfc6cb3c183ba73a21cd65037"
+  },
+  "日": {
+    "source": "subAnimJ",
+    "commit": "70c5b822e571a7eabc8f50c271b788eb07d41526",
+    "url": "https://github.com/k1LoW/subAnimJ/blob/70c5b822e571a7eabc8f50c271b788eb07d41526/svgsJa/26085.svg",
+    "sha256": "e4bb444284262014b744f3ccbdec3b8340cadfa59108ef110ae42450487f5fdc"
+  },
+  "川": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/24029.svg",
+    "sha256": "95df3d4a83912ebd8ecdd0783920330d8215bcdf53f483494bbace024529b178"
+  },
+  "工": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/24037.svg",
+    "sha256": "73fb46cf3ab52a2d1b2efc0e517127858752c8deeebbb31e3a9b50a211ede857"
+  },
+  "比": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/27604.svg",
+    "sha256": "3da7a8bb2ecd33c633f3d5a828692728501dc22a5056abb502a5789632f1bd6e"
+  },
+  "巾": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/24062.svg",
+    "sha256": "b41561c4ef22d582a72ac27c0fa8017a11f97bc0db73bfdd25017f834bcadf5f"
+  },
+  "戈": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/25096.svg",
+    "sha256": "b150ce1992a755c6def91fb63d11e406db6a1d06e206740a22a96a650d64651d"
+  },
+  "亥": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/20133.svg",
+    "sha256": "69e7c583763baa0298926fad9895ac3920b308118619b4915ae0039b9c3cd13d"
+  },
+  "匕": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/21269.svg",
+    "sha256": "de8188da667948081770edcc2bc824759711f98456f475951b3e1c089f895dd4"
+  },
+  "皮": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/30382.svg",
+    "sha256": "cf67cfe50cbb77e735b4a3298a81c7765e28dc75c2ae77e08121b7fd36163b59"
+  },
+  "各": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/21508.svg",
+    "sha256": "7282ff48642106899f7ba02de2daef5b437c7fe26795666c76e4611f5677fdf1"
+  },
+  "同": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/21516.svg",
+    "sha256": "bc23bd4ed1921bc5dad8bb3d8ce617d8b270d6f39cee24bc2541d7d0cb9e94a6"
+  },
+  "文": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/25991.svg",
+    "sha256": "c6a5bc1a64074faa2086380eba35d6f59962c72251bb1b3f8ac7ba7eae9c22b7"
+  },
+  "支": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/25903.svg",
+    "sha256": "8c65cc5c491d05f17f7a288c06bc23ca2d6ca024269197ef79e5a0b2e5a615b0"
+  },
+  "反": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/21453.svg",
+    "sha256": "26b1bf1a2f5525c2ad2330da54bacf98531a8bdfd03d1e7ecf80006db2bdee9f"
+  },
+  "本": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/26412.svg",
+    "sha256": "0c350e7ee46c61e0146cc7b77c467f9583ebec295801b2474b2fdd1e18b89afd"
+  },
+  "召": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/21484.svg",
+    "sha256": "e71933ba31259a40abe8e698b3c657b293f497f5635585fdeba900e36d4e9931"
+  },
+  "非": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/38750.svg",
+    "sha256": "74a4369827052a1ca29ea441d3fec78fc1ff8ff5ab28074a6447c7eb42eb1d88"
+  },
+  "介": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/20171.svg",
+    "sha256": "0d164a382691fb1ec6ec3ff172ee32938b0f46687fe6204d682673b5c100cc58"
+  },
+  "台": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/21488.svg",
+    "sha256": "bff528b7a62500b11b37e665b29bde5c56192ed7954db56cc0ae4e0ac0ef6a72"
+  },
+  "半": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/21322.svg",
+    "sha256": "cf1bb45c8a18a7285e1e7fe2237b25a509d1e212fb9f3ba8446595ff6eeba220"
+  },
+  "央": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/22830.svg",
+    "sha256": "5f38226f1409171a81ed30de32cef4f215ae53fd75422ddd29bd554335319eac"
+  },
+  "予": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/20104.svg",
+    "sha256": "258bddd7c0e03c54b44a1bffa42e247a565f3353431a6b413401a283ebcc03ad"
+  },
+  "申": {
+    "source": "subAnimJ",
+    "commit": "70c5b822e571a7eabc8f50c271b788eb07d41526",
+    "url": "https://github.com/k1LoW/subAnimJ/blob/70c5b822e571a7eabc8f50c271b788eb07d41526/svgsJa/30003.svg",
+    "sha256": "68e2cc5598d5ae58b18cf50cc1317353abd1dee7da345c7e203786bc8c489448"
+  },
+  "糸": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/31992.svg",
+    "sha256": "6c6f80b1805ab270ede03e314a7c0e3ad4a441bbe9b50ea36991e94c9cc20c57"
+  },
+  "矢": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/30690.svg",
+    "sha256": "30220b71ec24fb7899c7dcdfc5493081c0be8416dc0fd276984ab0187e252824"
+  },
+  "銀": {
+    "source": "subAnimJ",
+    "commit": "70c5b822e571a7eabc8f50c271b788eb07d41526",
+    "url": "https://github.com/k1LoW/subAnimJ/blob/70c5b822e571a7eabc8f50c271b788eb07d41526/svgsJa/37504.svg",
+    "sha256": "6ea22d7b9ea2ffe07a82279c2c7c354925eb546039b336473f8428d408ef415c"
+  },
+  "眼": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/30524.svg",
+    "sha256": "2144b2294fcc49b3c88d911335d35299a62a19c85dcdd983c0c8dee336ae334d"
+  },
+  "根": {
+    "source": "subAnimJ",
+    "commit": "70c5b822e571a7eabc8f50c271b788eb07d41526",
+    "url": "https://github.com/k1LoW/subAnimJ/blob/70c5b822e571a7eabc8f50c271b788eb07d41526/svgsJa/26681.svg",
+    "sha256": "4e2b30c090f718bdfca8d1d9d1b2df9698a50bbce3dc03ecff27d3f0b1c349bd"
+  },
+  "夂": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/22786.svg",
+    "sha256": "35dd0b65cfae6c51ae3fbed0dd97fa0716a7af985d147bb15986c881f03ac46f"
+  },
+  "走": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/36208.svg",
+    "sha256": "3f70b22cda8eb96868bb0973f86a786a2a84b6f733e768eecc43c90aa6f75f64"
+  },
+  "打": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/25171.svg",
+    "sha256": "a4dc911dcf26a30ba736c1ff543bd78611f8815d1a22df76205eb20c816389b5"
+  },
+  "拍": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/25293.svg",
+    "sha256": "3fc43c7d78d6fd8f7c14d62b212a35a1010220d92d98761074b75effc96d887c"
+  },
+  "折": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/25240.svg",
+    "sha256": "47c103875ceb99871d4c37556bfd9b091a7ce0b1dd14476ee3fbd68b78a42f5d"
+  },
+  "役": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/24441.svg",
+    "sha256": "fc82c6bafd3aad3b96810c2f560c92e73603722b81cdb664fd65116c5ad9d6a0"
+  },
+  "植": {
+    "source": "subAnimJ",
+    "commit": "70c5b822e571a7eabc8f50c271b788eb07d41526",
+    "url": "https://github.com/k1LoW/subAnimJ/blob/70c5b822e571a7eabc8f50c271b788eb07d41526/svgsJa/26893.svg",
+    "sha256": "d84c75c07e52773032fc64e0b43464606f336f696871dabc0983c04e8adc1e79"
+  },
+  "床": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/24202.svg",
+    "sha256": "6e5446fbb7e44bcc3eb7a60332dfbce4cc3c250ae6e567314943604a486a5de1"
+  },
+  "店": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/24215.svg",
+    "sha256": "2fe9351edc71c26697a995bbf4a2fe5518bb28364f426852a86784367e82db37"
+  },
+  "灯": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/28783.svg",
+    "sha256": "4c9a4904659382fb275b3bbdee11b19c8a37a406cd1c4ea5728faf6a0f89f879"
+  },
+  "項": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/38917.svg",
+    "sha256": "ea37860659a87eb882baaad8080198cde6ea31bd1b10f68df519dbd18198340c"
+  },
+  "順": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/38918.svg",
+    "sha256": "b9814b505748152b3a37de30ee7617b8f812a3f91e46a5ba41324c9666eab8ca"
+  },
+  "場": {
+    "source": "subAnimJ",
+    "commit": "70c5b822e571a7eabc8f50c271b788eb07d41526",
+    "url": "https://github.com/k1LoW/subAnimJ/blob/70c5b822e571a7eabc8f50c271b788eb07d41526/svgsJa/22580.svg",
+    "sha256": "2297ff49479257d20db40a8fe43c219b023aff70d6cf20a836d39a016bf6bb09"
+  },
+  "湯": {
+    "source": "subAnimJ",
+    "commit": "70c5b822e571a7eabc8f50c271b788eb07d41526",
+    "url": "https://github.com/k1LoW/subAnimJ/blob/70c5b822e571a7eabc8f50c271b788eb07d41526/svgsJa/28271.svg",
+    "sha256": "d43b71a58312ad0225390044c64fa67d08e8cdad48d37c46b6f1d7a3c4706c34"
+  },
+  "陽": {
+    "source": "subAnimJ",
+    "commit": "70c5b822e571a7eabc8f50c271b788eb07d41526",
+    "url": "https://github.com/k1LoW/subAnimJ/blob/70c5b822e571a7eabc8f50c271b788eb07d41526/svgsJa/38525.svg",
+    "sha256": "cf524b7ce55123182bc6beeea6972407172f55b5e78492fa5aeb281b8acb2063"
+  },
+  "清": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/28165.svg",
+    "sha256": "c3da8d4142bd58c1f0b816d84071ef1d9f93d45541f5cdc0ca187f199eaab046"
+  },
+  "河": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/27827.svg",
+    "sha256": "026247e1b37434d5e41bd009266f96a66fa9fea9b675758fc3579203c2fd7088"
+  },
+  "彳": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/24435.svg",
+    "sha256": "e44bd11be8b9652806f64f03eed250b5d71a4553b0f45c376ec9e7cd1ff840e3"
+  },
+  "屋": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/23627.svg",
+    "sha256": "dd8953f9e70c4204eb7ccd8ae655c68ec47988549097b2fce31efe02e2aa36f6"
+  },
+  "村": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/26449.svg",
+    "sha256": "6b17420c1bdf851478f66d6293fc4ff25f655a010cad3b4f117f229c05cda3ad"
+  },
+  "計": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/35336.svg",
+    "sha256": "2e9b17d5b2350f86684512d45ca6ab7f523dfad37f6414c1ee18faf523ce6687"
+  },
+  "語": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/35486.svg",
+    "sha256": "f0fac6321ded728566992df96ca6d957536bc83102dbc2be2a1c16bfe59cc71b"
+  },
+  "誠": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/35488.svg",
+    "sha256": "d19c47397d08f0e98180405f8f393df12f43befdc384ad3c520dc490437c9ee0"
+  },
+  "共": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/20849.svg",
+    "sha256": "44400ab9edd8ca3b944c74dd30994a43d2fcc7161b689c9e72d81639574c36eb"
+  },
+  "皿": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/30399.svg",
+    "sha256": "70e51f1fee8a52b4d938f768b82aeb0694e6c6fc704a1695dfc8bd8d1e51ed3e"
+  },
+  "休": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/20241.svg",
+    "sha256": "ee56527ae6dd07d5b72d61b384b24ba62c5572d38f0427fc296bd3e05b6906a1"
+  },
+  "弓": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/24339.svg",
+    "sha256": "24a3f7b09e4fdf2e326371a62b65814528ede62493a94b222dbc5cfd64bc7c2e"
+  },
+  "乚": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/20058.svg",
+    "sha256": "b5f885bfbd05952e5ad025ca75d9f7a6cd6064616e99cabe024704e4b39429df"
+  },
+  "乙": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/20057.svg",
+    "sha256": "ea52e6149e77c0e8dbd134182ada711538fe6b6828b5a0ab07b9977698c4ee86"
+  },
+  "几": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/20960.svg",
+    "sha256": "3a8a5edaf49d604ee00bbd21cf0df7f05ad6c351d30da582d624ff2e8ea6bd31"
+  },
+  "九": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/20061.svg",
+    "sha256": "525de9fc65843bbbf490db72fe4084e76d22999fd63ab130507797dde85e1c0a"
+  },
+  "夕": {
+    "source": "AnimCJK",
+    "commit": "c63765b150cbd567c71d05cf4a4f8d00b57045c9",
+    "url": "https://github.com/parsimonhi/animCJK/blob/c63765b150cbd567c71d05cf4a4f8d00b57045c9/svgsJa/22805.svg",
+    "sha256": "66fe83b497215175ba584b098270150a315464ff1b75036bc46cf8c93ae4c8b3"
+  }
+}

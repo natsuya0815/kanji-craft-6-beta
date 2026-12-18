@@ -1,0 +1,374 @@
+{
+  "守": {
+    "word": "留守",
+    "reading": "るす",
+    "jmdictId": "1552760",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "宇": {
+    "word": "宇宙",
+    "reading": "うちゅう",
+    "jmdictId": "1171300",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "針": {
+    "word": "針",
+    "reading": "はり",
+    "jmdictId": "1366210",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "銀": {
+    "word": "銀色",
+    "reading": "ぎんいろ",
+    "jmdictId": "1243560",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "眼": {
+    "word": "眼科",
+    "reading": "がんか",
+    "jmdictId": "1217150",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "根": {
+    "word": "根",
+    "reading": "ね",
+    "jmdictId": "1290020",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "打": {
+    "word": "打つ",
+    "reading": "うつ",
+    "jmdictId": "1408810",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "拍": {
+    "word": "拍手",
+    "reading": "はくしゅ",
+    "jmdictId": "1474820",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "折": {
+    "word": "折る",
+    "reading": "おる",
+    "jmdictId": "1385910",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "清": {
+    "word": "清書",
+    "reading": "せいしょ",
+    "jmdictId": "1378240",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "河": {
+    "word": "河川",
+    "reading": "かせん",
+    "jmdictId": "1193520",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "計": {
+    "word": "計算",
+    "reading": "けいさん",
+    "jmdictId": "1252140",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "語": {
+    "word": "言語",
+    "reading": "げんご",
+    "jmdictId": "1264420",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "誠": {
+    "word": "誠実",
+    "reading": "せいじつ",
+    "jmdictId": "1381180",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "村": {
+    "word": "村",
+    "reading": "むら",
+    "jmdictId": "1406820",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "項": {
+    "word": "項目",
+    "reading": "こうもく",
+    "jmdictId": "1283000",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "順": {
+    "word": "順番",
+    "reading": "じゅんばん",
+    "jmdictId": "1342390",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "床": {
+    "word": "床",
+    "reading": "ゆか",
+    "jmdictId": "1349380",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "店": {
+    "word": "店",
+    "reading": "みせ",
+    "jmdictId": "1582120",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "宗": {
+    "word": "宗教",
+    "reading": "しゅうきょう",
+    "jmdictId": "1331400",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "言": {
+    "word": "発言",
+    "reading": "はつげん",
+    "jmdictId": "1477350",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "階": {
+    "word": "階段",
+    "reading": "かいだん",
+    "jmdictId": "1203090",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "心": {
+    "word": "心",
+    "reading": "こころ",
+    "jmdictId": "1360480",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "圧": {
+    "word": "圧力",
+    "reading": "あつりょく",
+    "jmdictId": "1153340",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "屋": {
+    "word": "屋根",
+    "reading": "やね",
+    "jmdictId": "1182700",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "植": {
+    "word": "植える",
+    "reading": "うえる",
+    "jmdictId": "1357250",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "役": {
+    "word": "役目",
+    "reading": "やくめ",
+    "jmdictId": "1538080",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "場": {
+    "word": "場所",
+    "reading": "ばしょ",
+    "jmdictId": "1355850",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "湯": {
+    "word": "お湯",
+    "reading": "おゆ",
+    "jmdictId": "1002510",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "陽": {
+    "word": "太陽",
+    "reading": "たいよう",
+    "jmdictId": "1408370",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "増": {
+    "word": "増える",
+    "reading": "ふえる",
+    "jmdictId": "1602440",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "灯": {
+    "word": "灯り",
+    "reading": "あかり",
+    "jmdictId": "1586210",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "宣": {
+    "word": "宣言",
+    "reading": "せんげん",
+    "jmdictId": "1389680",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "専": {
+    "word": "専用",
+    "reading": "せんよう",
+    "jmdictId": "1596240",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "泉": {
+    "word": "温泉",
+    "reading": "おんせん",
+    "jmdictId": "1183450",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "銭": {
+    "word": "銭湯",
+    "reading": "せんとう",
+    "jmdictId": "1392420",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "善": {
+    "word": "改善",
+    "reading": "かいぜん",
+    "jmdictId": "1200960",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "奏": {
+    "word": "演奏",
+    "reading": "えんそう",
+    "jmdictId": "1607520",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "窓": {
+    "word": "窓",
+    "reading": "まど",
+    "jmdictId": "1401400",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "層": {
+    "word": "地層",
+    "reading": "ちそう",
+    "jmdictId": "1421320",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "操": {
+    "word": "体操",
+    "reading": "たいそう",
+    "jmdictId": "1409580",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "蔵": {
+    "word": "冷蔵庫",
+    "reading": "れいぞうこ",
+    "jmdictId": "1557110",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "臓": {
+    "word": "心臓",
+    "reading": "しんぞう",
+    "jmdictId": "1360770",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "存": {
+    "word": "存在",
+    "reading": "そんざい",
+    "jmdictId": "1406150",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "尊": {
+    "word": "尊敬",
+    "reading": "そんけい",
+    "jmdictId": "1406400",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "退": {
+    "word": "退院",
+    "reading": "たいいん",
+    "jmdictId": "1411300",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "宅": {
+    "word": "自宅",
+    "reading": "じたく",
+    "jmdictId": "1318260",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "担": {
+    "word": "担当",
+    "reading": "たんとう",
+    "jmdictId": "1418160",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "探": {
+    "word": "探検",
+    "reading": "たんけん",
+    "jmdictId": "1597250",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "段": {
+    "word": "階段",
+    "reading": "かいだん",
+    "jmdictId": "1203090",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "値": {
+    "word": "値段",
+    "reading": "ねだん",
+    "jmdictId": "1600160",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "宙": {
+    "word": "宇宙",
+    "reading": "うちゅう",
+    "jmdictId": "1171300",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "庁": {
+    "word": "県庁",
+    "reading": "けんちょう",
+    "jmdictId": "1258880",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "頂": {
+    "word": "山頂",
+    "reading": "さんちょう",
+    "jmdictId": "1303060",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "腸": {
+    "word": "大腸",
+    "reading": "だいちょう",
+    "jmdictId": "1414560",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "潮": {
+    "word": "潮風",
+    "reading": "しおかぜ",
+    "jmdictId": "1428710",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "賃": {
+    "word": "運賃",
+    "reading": "うんちん",
+    "jmdictId": "1172820",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "痛": {
+    "word": "頭痛",
+    "reading": "ずつう",
+    "jmdictId": "1450890",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "敵": {
+    "word": "敵",
+    "reading": "てき",
+    "jmdictId": "1582000",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "展": {
+    "word": "展覧会",
+    "reading": "てんらんかい",
+    "jmdictId": "1440660",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "討": {
+    "word": "検討",
+    "reading": "けんとう",
+    "jmdictId": "1258000",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  },
+  "党": {
+    "word": "政党",
+    "reading": "せいとう",
+    "jmdictId": "1376060",
+    "source": "https://www.edrdg.org/jmdict/j_jmdict.html"
+  }
+}

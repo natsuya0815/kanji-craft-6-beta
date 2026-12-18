@@ -1,0 +1,480 @@
+{
+  "questions": [
+    {
+      "k": "宣",
+      "id": "s5:宣:0",
+      "cue": "開会を【せん】言する",
+      "reading": "せん",
+      "word": "宣言",
+      "wordReading": "せんげん",
+      "jmdictId": "1389680"
+    },
+    {
+      "k": "専",
+      "id": "s5:専:0",
+      "cue": "子ども【せん】用のいす",
+      "reading": "せん",
+      "word": "専用",
+      "wordReading": "せんよう",
+      "jmdictId": "1596240"
+    },
+    {
+      "k": "泉",
+      "id": "s5:泉:0",
+      "cue": "家族で温【せん】に入る",
+      "reading": "せん",
+      "word": "温泉",
+      "wordReading": "おんせん",
+      "jmdictId": "1183450"
+    },
+    {
+      "k": "泉",
+      "id": "s5:泉:1",
+      "cue": "森の【いずみ】から水がわく",
+      "reading": "いずみ",
+      "word": "泉",
+      "wordReading": "いずみ",
+      "jmdictId": "1390780"
+    },
+    {
+      "k": "銭",
+      "id": "s5:銭:0",
+      "cue": "町の【せん】湯に行く",
+      "reading": "せん",
+      "word": "銭湯",
+      "wordReading": "せんとう",
+      "jmdictId": "1392420"
+    },
+    {
+      "k": "銭",
+      "id": "s5:銭:1",
+      "cue": "財布に小【ぜに】がある",
+      "reading": "ぜに",
+      "word": "小銭",
+      "wordReading": "こぜに",
+      "jmdictId": "1348470"
+    },
+    {
+      "k": "善",
+      "id": "s5:善:0",
+      "cue": "けがを防ぐためにルールを改【ぜん】する",
+      "reading": "ぜん",
+      "word": "改善",
+      "wordReading": "かいぜん",
+      "jmdictId": "1200960"
+    },
+    {
+      "k": "奏",
+      "id": "s5:奏:0",
+      "cue": "ピアノを演【そう】する",
+      "reading": "そう",
+      "word": "演奏",
+      "wordReading": "えんそう",
+      "jmdictId": "1607520"
+    },
+    {
+      "k": "奏",
+      "id": "s5:奏:1",
+      "cue": "楽器で音を【かな】でる",
+      "reading": "かな",
+      "word": "奏でる",
+      "wordReading": "かなでる",
+      "jmdictId": "1399470"
+    },
+    {
+      "k": "窓",
+      "id": "s5:窓:0",
+      "cue": "教室の【まど】を開ける",
+      "reading": "まど",
+      "word": "窓",
+      "wordReading": "まど",
+      "jmdictId": "1401400"
+    },
+    {
+      "k": "窓",
+      "id": "s5:窓:1",
+      "cue": "車【そう】から海が見える",
+      "reading": "そう",
+      "word": "車窓",
+      "wordReading": "しゃそう",
+      "jmdictId": "1323190"
+    },
+    {
+      "k": "層",
+      "id": "s5:層:0",
+      "cue": "川の近くで地【そう】を観察する",
+      "reading": "そう",
+      "word": "地層",
+      "wordReading": "ちそう",
+      "jmdictId": "1421320"
+    },
+    {
+      "k": "操",
+      "id": "s5:操:0",
+      "cue": "朝の体【そう】をする",
+      "reading": "そう",
+      "word": "体操",
+      "wordReading": "たいそう",
+      "jmdictId": "1409580"
+    },
+    {
+      "k": "操",
+      "id": "s5:操:1",
+      "cue": "人形を糸で【あやつ】る",
+      "reading": "あやつ",
+      "word": "操る",
+      "wordReading": "あやつる",
+      "jmdictId": "1400010"
+    },
+    {
+      "k": "蔵",
+      "id": "s5:蔵:0",
+      "cue": "牛乳を冷【ぞう】庫に入れる",
+      "reading": "ぞう",
+      "word": "冷蔵庫",
+      "wordReading": "れいぞうこ",
+      "jmdictId": "1557110"
+    },
+    {
+      "k": "蔵",
+      "id": "s5:蔵:1",
+      "cue": "古い道具を【くら】にしまう",
+      "reading": "くら",
+      "word": "蔵",
+      "wordReading": "くら",
+      "jmdictId": "1592380"
+    },
+    {
+      "k": "臓",
+      "id": "s5:臓:0",
+      "cue": "走ると心【ぞう】の鼓動が速くなる",
+      "reading": "ぞう",
+      "word": "心臓",
+      "wordReading": "しんぞう",
+      "jmdictId": "1360770"
+    },
+    {
+      "k": "存",
+      "id": "s5:存:0",
+      "cue": "深い海にも生き物が【そん】在する",
+      "reading": "そん",
+      "word": "存在",
+      "wordReading": "そんざい",
+      "jmdictId": "1406150"
+    },
+    {
+      "k": "存",
+      "id": "s5:存:1",
+      "cue": "写真を保【ぞん】する",
+      "reading": "ぞん",
+      "word": "保存",
+      "wordReading": "ほぞん",
+      "jmdictId": "1513940"
+    },
+    {
+      "k": "尊",
+      "id": "s5:尊:0",
+      "cue": "祖父を【そん】敬している",
+      "reading": "そん",
+      "word": "尊敬",
+      "wordReading": "そんけい",
+      "jmdictId": "1406400"
+    },
+    {
+      "k": "尊",
+      "id": "s5:尊:1",
+      "cue": "命は【とうと】い",
+      "reading": "とうと",
+      "word": "尊い",
+      "wordReading": "とうとい",
+      "jmdictId": "1598620"
+    },
+    {
+      "k": "退",
+      "id": "s5:退:0",
+      "cue": "けがが治って【たい】院する",
+      "reading": "たい",
+      "word": "退院",
+      "wordReading": "たいいん",
+      "jmdictId": "1411300"
+    },
+    {
+      "k": "退",
+      "id": "s5:退:1",
+      "cue": "危ないので、一歩後ろへ【しりぞ】く",
+      "reading": "しりぞ",
+      "word": "退く",
+      "wordReading": "しりぞく",
+      "jmdictId": "1595084"
+    },
+    {
+      "k": "宅",
+      "id": "s5:宅:0",
+      "cue": "学校から自【たく】に帰る",
+      "reading": "たく",
+      "word": "自宅",
+      "wordReading": "じたく",
+      "jmdictId": "1318260"
+    },
+    {
+      "k": "担",
+      "id": "s5:担:0",
+      "cue": "掃除の【たん】当を決める",
+      "reading": "たん",
+      "word": "担当",
+      "wordReading": "たんとう",
+      "jmdictId": "1418160"
+    },
+    {
+      "k": "担",
+      "id": "s5:担:1",
+      "cue": "祭りでみこしを【かつ】ぐ",
+      "reading": "かつ",
+      "word": "担ぐ",
+      "wordReading": "かつぐ",
+      "jmdictId": "1418140"
+    },
+    {
+      "k": "担",
+      "id": "s5:担:2",
+      "cue": "代表として大事な役目を【にな】う",
+      "reading": "にな",
+      "word": "担う",
+      "wordReading": "になう",
+      "jmdictId": "1599900"
+    },
+    {
+      "k": "探",
+      "id": "s5:探:0",
+      "cue": "森を【たん】検する",
+      "reading": "たん",
+      "word": "探検",
+      "wordReading": "たんけん",
+      "jmdictId": "1597250"
+    },
+    {
+      "k": "探",
+      "id": "s5:探:1",
+      "cue": "なくした鍵を【さが】す",
+      "reading": "さが",
+      "word": "探す",
+      "wordReading": "さがす",
+      "jmdictId": "1593670"
+    },
+    {
+      "k": "探",
+      "id": "s5:探:2",
+      "cue": "音がした場所を【さぐ】る",
+      "reading": "さぐ",
+      "word": "探る",
+      "wordReading": "さぐる",
+      "jmdictId": "1418260"
+    },
+    {
+      "k": "段",
+      "id": "s5:段:0",
+      "cue": "階【だん】を上る",
+      "reading": "だん",
+      "word": "階段",
+      "wordReading": "かいだん",
+      "jmdictId": "1203090"
+    },
+    {
+      "k": "値",
+      "id": "s5:値:0",
+      "cue": "店で本の【ね】段を見る",
+      "reading": "ね",
+      "word": "値段",
+      "wordReading": "ねだん",
+      "jmdictId": "1600160"
+    },
+    {
+      "k": "値",
+      "id": "s5:値:1",
+      "cue": "温度計の数【ち】を読む",
+      "reading": "ち",
+      "word": "数値",
+      "wordReading": "すうち",
+      "jmdictId": "1373160"
+    },
+    {
+      "k": "値",
+      "id": "s5:値:2",
+      "cue": "式の【あたい】を求める",
+      "reading": "あたい",
+      "word": "値",
+      "wordReading": "あたい",
+      "jmdictId": "1581630"
+    },
+    {
+      "k": "宙",
+      "id": "s5:宙:0",
+      "cue": "宇【ちゅう】のことを本で調べる",
+      "reading": "ちゅう",
+      "word": "宇宙",
+      "wordReading": "うちゅう",
+      "jmdictId": "1171300"
+    },
+    {
+      "k": "庁",
+      "id": "s5:庁:0",
+      "cue": "県の仕事を知るため県【ちょう】を見学する",
+      "reading": "ちょう",
+      "word": "県庁",
+      "wordReading": "けんちょう",
+      "jmdictId": "1258880"
+    },
+    {
+      "k": "頂",
+      "id": "s5:頂:0",
+      "cue": "山【ちょう】から町を見下ろす",
+      "reading": "ちょう",
+      "word": "山頂",
+      "wordReading": "さんちょう",
+      "jmdictId": "1303060"
+    },
+    {
+      "k": "頂",
+      "id": "s5:頂:1",
+      "cue": "山の【いただき】に雪が積もる",
+      "reading": "いただき",
+      "word": "頂",
+      "wordReading": "いただき",
+      "jmdictId": "1430200"
+    },
+    {
+      "k": "腸",
+      "id": "s5:腸:0",
+      "cue": "大【ちょう】のはたらきを学ぶ",
+      "reading": "ちょう",
+      "word": "大腸",
+      "wordReading": "だいちょう",
+      "jmdictId": "1414560"
+    },
+    {
+      "k": "潮",
+      "id": "s5:潮:0",
+      "cue": "海から【しお】風が吹いてくる",
+      "reading": "しお",
+      "word": "潮風",
+      "wordReading": "しおかぜ",
+      "jmdictId": "1428710"
+    },
+    {
+      "k": "潮",
+      "id": "s5:潮:1",
+      "cue": "満【ちょう】で海の水位が高くなる",
+      "reading": "ちょう",
+      "word": "満潮",
+      "wordReading": "まんちょう",
+      "jmdictId": "1526870"
+    },
+    {
+      "k": "賃",
+      "id": "s5:賃:0",
+      "cue": "バスの運【ちん】を払う",
+      "reading": "ちん",
+      "word": "運賃",
+      "wordReading": "うんちん",
+      "jmdictId": "1172820"
+    },
+    {
+      "k": "痛",
+      "id": "s5:痛:0",
+      "cue": "頭【つう】で保健室に行く",
+      "reading": "つう",
+      "word": "頭痛",
+      "wordReading": "ずつう",
+      "jmdictId": "1450890"
+    },
+    {
+      "k": "痛",
+      "id": "s5:痛:1",
+      "cue": "転んでひざが【いた】い",
+      "reading": "いた",
+      "word": "痛い",
+      "wordReading": "いたい",
+      "jmdictId": "1432680"
+    },
+    {
+      "k": "敵",
+      "id": "s5:敵:0",
+      "cue": "ゲームで【てき】から逃げる",
+      "reading": "てき",
+      "word": "敵",
+      "wordReading": "てき",
+      "jmdictId": "1582000"
+    },
+    {
+      "k": "展",
+      "id": "s5:展:0",
+      "cue": "絵の【てん】覧会に行く",
+      "reading": "てん",
+      "word": "展覧会",
+      "wordReading": "てんらんかい",
+      "jmdictId": "1440660"
+    },
+    {
+      "k": "討",
+      "id": "s5:討:0",
+      "cue": "遠足の行き先を検【とう】する",
+      "reading": "とう",
+      "word": "検討",
+      "wordReading": "けんとう",
+      "jmdictId": "1258000"
+    },
+    {
+      "k": "党",
+      "id": "s5:党:0",
+      "cue": "いろいろな政【とう】の考えを比べる",
+      "reading": "とう",
+      "word": "政党",
+      "wordReading": "せいとう",
+      "jmdictId": "1376060"
+    }
+  ],
+  "boss": [
+    {
+      "word": "宣言",
+      "per": [
+        "せん",
+        "げん"
+      ],
+      "meaning": "考えや決まりをはっきりと伝えること",
+      "stage": 5,
+      "jmdictId": "1389680"
+    },
+    {
+      "word": "宇宙",
+      "per": [
+        "う",
+        "ちゅう"
+      ],
+      "meaning": "地球や星などがある広い空間",
+      "stage": 5,
+      "jmdictId": "1171300"
+    },
+    {
+      "word": "階段",
+      "per": [
+        "かい",
+        "だん"
+      ],
+      "meaning": "一段ずつ上り下りする通り道",
+      "stage": 5,
+      "jmdictId": "1203090"
+    },
+    {
+      "word": "心臓",
+      "per": [
+        "しん",
+        "ぞう"
+      ],
+      "meaning": "血液を全身に送り出す臓器",
+      "stage": 5,
+      "jmdictId": "1360770"
+    }
+  ],
+  "dictionary": "EDRDG JMdict_e",
+  "galleryScope": "Whole bank; no two tiles may have mask IoU >= .60 after independent centering/scaling and 1 px shifts."
+}
