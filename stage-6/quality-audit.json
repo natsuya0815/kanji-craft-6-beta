@@ -1,0 +1,471 @@
+{
+  "questions": [
+    {
+      "k": "糖",
+      "id": "s6:糖:0",
+      "cue": "紅茶に砂【とう】を入れる",
+      "reading": "とう",
+      "word": "砂糖",
+      "wordReading": "さとう",
+      "jmdictId": "1291600"
+    },
+    {
+      "k": "届",
+      "id": "s6:届:0",
+      "cue": "手紙が【とど】く",
+      "reading": "とど",
+      "word": "届く",
+      "wordReading": "とどく",
+      "jmdictId": "1457200"
+    },
+    {
+      "k": "難",
+      "id": "s6:難:0",
+      "cue": "困【なん】を乗り越える",
+      "reading": "なん",
+      "word": "困難",
+      "wordReading": "こんなん",
+      "jmdictId": "1289620"
+    },
+    {
+      "k": "難",
+      "id": "s6:難:1",
+      "cue": "【むずか】しい問題を解く",
+      "reading": "むずか",
+      "word": "難しい",
+      "wordReading": "むずかしい",
+      "jmdictId": "1460850"
+    },
+    {
+      "k": "乳",
+      "id": "s6:乳:0",
+      "cue": "牛【にゅう】を飲む",
+      "reading": "にゅう",
+      "word": "牛乳",
+      "wordReading": "ぎゅうにゅう",
+      "jmdictId": "1231590"
+    },
+    {
+      "k": "乳",
+      "id": "s6:乳:1",
+      "cue": "赤ちゃんが【ちち】を飲む",
+      "reading": "ちち",
+      "word": "乳",
+      "wordReading": "ちち",
+      "jmdictId": "1464980"
+    },
+    {
+      "k": "納",
+      "id": "s6:納:0",
+      "cue": "商品を【のう】品する",
+      "reading": "のう",
+      "word": "納品",
+      "wordReading": "のうひん",
+      "jmdictId": "1470100"
+    },
+    {
+      "k": "納",
+      "id": "s6:納:1",
+      "cue": "税金を【おさ】める",
+      "reading": "おさ",
+      "word": "納める",
+      "wordReading": "おさめる",
+      "jmdictId": "1589090"
+    },
+    {
+      "k": "脳",
+      "id": "s6:脳:0",
+      "cue": "【のう】の働きを学ぶ",
+      "reading": "のう",
+      "word": "脳",
+      "wordReading": "のう",
+      "jmdictId": "1470380"
+    },
+    {
+      "k": "派",
+      "id": "s6:派:0",
+      "cue": "【は】手な服を着る",
+      "reading": "は",
+      "word": "派手",
+      "wordReading": "はで",
+      "jmdictId": "1471140"
+    },
+    {
+      "k": "拝",
+      "id": "s6:拝:0",
+      "cue": "先生の作品を【はい】見する",
+      "reading": "はい",
+      "word": "拝見",
+      "wordReading": "はいけん",
+      "jmdictId": "1472270"
+    },
+    {
+      "k": "拝",
+      "id": "s6:拝:1",
+      "cue": "神様を【おが】む",
+      "reading": "おが",
+      "word": "拝む",
+      "wordReading": "おがむ",
+      "jmdictId": "1472230"
+    },
+    {
+      "k": "背",
+      "id": "s6:背:0",
+      "cue": "【せ】中を伸ばす",
+      "reading": "せ",
+      "word": "背中",
+      "wordReading": "せなか",
+      "jmdictId": "1472800"
+    },
+    {
+      "k": "背",
+      "id": "s6:背:1",
+      "cue": "【はい】景を描く",
+      "reading": "はい",
+      "word": "背景",
+      "wordReading": "はいけい",
+      "jmdictId": "1472720"
+    },
+    {
+      "k": "背",
+      "id": "s6:背:2",
+      "cue": "命令に【そむ】く",
+      "reading": "そむ",
+      "word": "背く",
+      "wordReading": "そむく",
+      "jmdictId": "1472680"
+    },
+    {
+      "k": "俳",
+      "id": "s6:俳:0",
+      "cue": "【はい】句を作る",
+      "reading": "はい",
+      "word": "俳句",
+      "wordReading": "はいく",
+      "jmdictId": "1471900"
+    },
+    {
+      "k": "班",
+      "id": "s6:班:0",
+      "cue": "【はん】ごとに話し合う",
+      "reading": "はん",
+      "word": "班",
+      "wordReading": "はん",
+      "jmdictId": "1481640"
+    },
+    {
+      "k": "否",
+      "id": "s6:否:0",
+      "cue": "合【ひ】を発表する",
+      "reading": "ひ",
+      "word": "合否",
+      "wordReading": "ごうひ",
+      "jmdictId": "1285200"
+    },
+    {
+      "k": "批",
+      "id": "s6:批:0",
+      "cue": "本を【ひ】評する",
+      "reading": "ひ",
+      "word": "批評",
+      "wordReading": "ひひょう",
+      "jmdictId": "1483440"
+    },
+    {
+      "k": "秘",
+      "id": "s6:秘:0",
+      "cue": "【ひ】密を守る",
+      "reading": "ひ",
+      "word": "秘密",
+      "wordReading": "ひみつ",
+      "jmdictId": "1484150"
+    },
+    {
+      "k": "俵",
+      "id": "s6:俵:0",
+      "cue": "大相撲の土【ひょう】",
+      "reading": "ひょう",
+      "word": "土俵",
+      "wordReading": "どひょう",
+      "jmdictId": "1445550"
+    },
+    {
+      "k": "俵",
+      "id": "s6:俵:1",
+      "cue": "米を【たわら】に詰める",
+      "reading": "たわら",
+      "word": "俵",
+      "wordReading": "たわら",
+      "jmdictId": "1583390"
+    },
+    {
+      "k": "奮",
+      "id": "s6:奮:0",
+      "cue": "試合を見て興【ふん】する",
+      "reading": "ふん",
+      "word": "興奮",
+      "wordReading": "こうふん",
+      "jmdictId": "1238380"
+    },
+    {
+      "k": "奮",
+      "id": "s6:奮:1",
+      "cue": "勇気を【ふる】う",
+      "reading": "ふる",
+      "word": "奮う",
+      "wordReading": "ふるう",
+      "jmdictId": "1504700"
+    },
+    {
+      "k": "並",
+      "id": "s6:並:0",
+      "cue": "列に【なら】ぶ",
+      "reading": "なら",
+      "word": "並ぶ",
+      "wordReading": "ならぶ",
+      "jmdictId": "1508380"
+    },
+    {
+      "k": "並",
+      "id": "s6:並:1",
+      "cue": "【なみ】の成績",
+      "reading": "なみ",
+      "word": "並",
+      "wordReading": "なみ",
+      "jmdictId": "1599620"
+    },
+    {
+      "k": "並",
+      "id": "s6:並:2",
+      "cue": "二つの道が【へい】行する",
+      "reading": "へい",
+      "word": "並行",
+      "wordReading": "へいこう",
+      "jmdictId": "1508480"
+    },
+    {
+      "k": "陛",
+      "id": "s6:陛:0",
+      "cue": "天皇【へい】下",
+      "reading": "へい",
+      "word": "陛下",
+      "wordReading": "へいか",
+      "jmdictId": "1508740"
+    },
+    {
+      "k": "片",
+      "id": "s6:片:0",
+      "cue": "【かた】手で持つ",
+      "reading": "かた",
+      "word": "片手",
+      "wordReading": "かたて",
+      "jmdictId": "1511690"
+    },
+    {
+      "k": "片",
+      "id": "s6:片:1",
+      "cue": "紙【へん】を拾う",
+      "reading": "へん",
+      "word": "紙片",
+      "wordReading": "しへん",
+      "jmdictId": "1646580"
+    },
+    {
+      "k": "暮",
+      "id": "s6:暮:0",
+      "cue": "日が【く】れる",
+      "reading": "く",
+      "word": "暮れる",
+      "wordReading": "くれる",
+      "jmdictId": "1514960"
+    },
+    {
+      "k": "暮",
+      "id": "s6:暮:1",
+      "cue": "お歳【ぼ】を贈る",
+      "reading": "ぼ",
+      "word": "歳暮",
+      "wordReading": "せいぼ",
+      "jmdictId": "1295000"
+    },
+    {
+      "k": "宝",
+      "id": "s6:宝:0",
+      "cue": "【たから】物を大事にする",
+      "reading": "たから",
+      "word": "宝物",
+      "wordReading": "たからもの",
+      "jmdictId": "1584080"
+    },
+    {
+      "k": "宝",
+      "id": "s6:宝:1",
+      "cue": "【ほう】石が光る",
+      "reading": "ほう",
+      "word": "宝石",
+      "wordReading": "ほうせき",
+      "jmdictId": "1516220"
+    },
+    {
+      "k": "亡",
+      "id": "s6:亡:0",
+      "cue": "事故で【な】くなる人を減らす",
+      "reading": "な",
+      "word": "亡くなる",
+      "wordReading": "なくなる",
+      "jmdictId": "1518540"
+    },
+    {
+      "k": "亡",
+      "id": "s6:亡:1",
+      "cue": "死【ぼう】事故を防ぐ",
+      "reading": "ぼう",
+      "word": "死亡",
+      "wordReading": "しぼう",
+      "jmdictId": "1310950"
+    },
+    {
+      "k": "棒",
+      "id": "s6:棒:0",
+      "cue": "鉄【ぼう】で遊ぶ",
+      "reading": "ぼう",
+      "word": "鉄棒",
+      "wordReading": "てつぼう",
+      "jmdictId": "1438030"
+    },
+    {
+      "k": "枚",
+      "id": "s6:枚:0",
+      "cue": "紙の【まい】数を数える",
+      "reading": "まい",
+      "word": "枚数",
+      "wordReading": "まいすう",
+      "jmdictId": "1524630"
+    },
+    {
+      "k": "幕",
+      "id": "s6:幕:0",
+      "cue": "舞台の【まく】が上がる",
+      "reading": "まく",
+      "word": "幕",
+      "wordReading": "まく",
+      "jmdictId": "1524750"
+    },
+    {
+      "k": "幕",
+      "id": "s6:幕:1",
+      "cue": "鎌倉【ばく】府について学ぶ",
+      "reading": "ばく",
+      "word": "幕府",
+      "wordReading": "ばくふ",
+      "jmdictId": "1524820"
+    },
+    {
+      "k": "密",
+      "id": "s6:密:0",
+      "cue": "細かい部分まで精【みつ】に作る",
+      "reading": "みつ",
+      "word": "精密",
+      "wordReading": "せいみつ",
+      "jmdictId": "1380190"
+    },
+    {
+      "k": "盟",
+      "id": "s6:盟:0",
+      "cue": "同【めい】を結ぶ",
+      "reading": "めい",
+      "word": "同盟",
+      "wordReading": "どうめい",
+      "jmdictId": "1599290"
+    },
+    {
+      "k": "模",
+      "id": "s6:模:0",
+      "cue": "船の【も】型を作る",
+      "reading": "も",
+      "word": "模型",
+      "wordReading": "もけい",
+      "jmdictId": "1533650"
+    },
+    {
+      "k": "模",
+      "id": "s6:模:1",
+      "cue": "大規【ぼ】な工事",
+      "reading": "ぼ",
+      "word": "規模",
+      "wordReading": "きぼ",
+      "jmdictId": "1223090"
+    },
+    {
+      "k": "訳",
+      "id": "s6:訳:0",
+      "cue": "英語を日本語に翻【やく】する",
+      "reading": "やく",
+      "word": "翻訳",
+      "wordReading": "ほんやく",
+      "jmdictId": "1523400"
+    },
+    {
+      "k": "訳",
+      "id": "s6:訳:1",
+      "cue": "遅刻した【わけ】を説明する",
+      "reading": "わけ",
+      "word": "訳",
+      "wordReading": "わけ",
+      "jmdictId": "1538330"
+    },
+    {
+      "k": "郵",
+      "id": "s6:郵:0",
+      "cue": "【ゆう】便局で手紙を出す",
+      "reading": "ゆう",
+      "word": "郵便局",
+      "wordReading": "ゆうびんきょく",
+      "jmdictId": "1542430"
+    }
+  ],
+  "boss": [
+    {
+      "word": "秘密",
+      "per": [
+        "ひ",
+        "みつ"
+      ],
+      "meaning": "人に知られないようにすること",
+      "stage": 6,
+      "jmdictId": "1484150"
+    },
+    {
+      "word": "難題",
+      "per": [
+        "なん",
+        "だい"
+      ],
+      "meaning": "解くのが難しい問題",
+      "stage": 6,
+      "jmdictId": "1461020"
+    },
+    {
+      "word": "郵便",
+      "per": [
+        "ゆう",
+        "びん"
+      ],
+      "meaning": "手紙などを届ける仕組み",
+      "stage": 6,
+      "jmdictId": "1605680"
+    },
+    {
+      "word": "糖分",
+      "per": [
+        "とう",
+        "ぶん"
+      ],
+      "meaning": "食べ物に含まれる糖",
+      "stage": 6,
+      "jmdictId": "1449650"
+    }
+  ],
+  "dictionary": "EDRDG JMdict_e",
+  "galleryScope": "Whole bank; no two tiles may have mask IoU >= .60 after independent centering/scaling and 1 px shifts."
+}

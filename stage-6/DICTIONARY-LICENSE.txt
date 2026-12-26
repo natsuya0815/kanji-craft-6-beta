@@ -1,0 +1,9 @@
+Stage 5 dictionary verification
+Japanese headwords, readings and identifiers were checked against JMdict_e.
+JMdict is the property of the Electronic Dictionary Research and Development Group (EDRDG).
+Project: https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project
+Dictionary licence: https://www.edrdg.org/edrdg/licence.html
+The extracted spellings, readings and IDs are made available under CC BY-SA 4.0:
+https://creativecommons.org/licenses/by-sa/4.0/
+The questions and short meanings are original educational text, not translations copied from entries.
+Glyph data are separately licensed under the Arphic Public License; see ../ARPHICPL.TXT.
